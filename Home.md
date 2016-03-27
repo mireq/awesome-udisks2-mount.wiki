@@ -1,0 +1,1 @@
+# Automounter for awesome wm
